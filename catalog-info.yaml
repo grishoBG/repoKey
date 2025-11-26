@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: keyclokcool-keycloak
+  title: Keycloak Realm - keyclokcool
+  description: >
+    A preconfigured Keycloak authentication service for realm 'keyclokcool'
+    with client '10210210210'.
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: /
+spec:
+  type: service
+  owner: group:Group4
+  lifecycle: experimental
+  system: authentication
+  providesApis:
+    - keyclokcool-auth-api

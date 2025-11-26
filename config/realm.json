@@ -1,0 +1,57 @@
+{
+  "realm": "keyclokcool",
+  "enabled": true,
+  "sslRequired": "external",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "resetPasswordAllowed": true,
+  "bruteForceProtected": true,
+  "passwordPolicy": "length(8) and digits(1)",
+
+  "displayName": "keyclokcool Realm",
+  "loginTheme": "base",
+
+  "roles": {
+    "realm": [
+      "user,admin"
+    ]
+  },
+
+  "clients": [
+    {
+      "clientId": "10210210210",
+      "name": "Client - 10210210210",
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "redirectUris": [
+        "http://localhost:5000/*"
+      ],
+      "webOrigins": ["*"],
+      "attributes": { "post.logout.redirect.uris": "+" }
+    }
+  ],
+
+  "users": [
+    {
+      "username": "admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Admin",
+      "lastName": "User",
+      "email": "admin@example.com",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "user,admin"
+      ]
+    }
+  ]
+}
